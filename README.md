@@ -1,15 +1,28 @@
 # Hi, I'm Kosmik
 
-I stream as **Kosmik** and build small tools for streamers: local, free, and running on your own PC. No accounts, no cloud, nothing to host.
+I stream as **Kosmik** and build small tools for streamers: free, local, and running on your own PC. No accounts, no cloud, nothing to host.
 
 ## Projects
 
-- **[Kosmik Voice](https://github.com/kosmik-code/kosmik-voice)** · Discord voice overlay for OBS. Reactive images or fixed slots per person, five themes (Pixel café, Clean, Neón, Cómic, Glass), aliases, and a live editor in Spanish or English. Talks to your Discord client through local RPC; no bot joins the call. Lives in the tray and updates itself.
+| | What it does | Download |
+|---|---|---|
+| **[Kosmik Voice](https://github.com/kosmik-code/kosmik-voice)** | Shows who's talking in your Discord call, right on your stream | [Latest release](https://github.com/kosmik-code/kosmik-voice/releases/latest) |
+| **[Kosmik Layouts](https://github.com/kosmik-code/kosmik-layouts)** | Rearranges your OBS scene for each game you play | [Latest release](https://github.com/kosmik-code/kosmik-layouts/releases/latest) |
+| **[Kosmik Stagehand](https://github.com/kosmik-code/kosmik-stagehand)** | Starts your stream software for you when OBS opens | [Latest release](https://github.com/kosmik-code/kosmik-stagehand/releases/latest) |
 
-- **[Kosmik Layouts](https://github.com/kosmik-code/kosmik-layouts)** · Per-game OBS layouts in one scene. Open a game and your camera, chat and alerts slide to where you placed them for it, and your game capture points at it; close it and you're back to your "just chatting" layout. No scene switching, no hotkeys, and it never creates, deletes or renames anything in OBS.
+- **Kosmik Voice** is a Discord voice overlay for OBS: avatars or your own pictures that react when people talk, mute or deafen, with ready-made templates, five styles (Clean, Pixel café, Neón, Cómic, Glass) and nicknames. It talks to your own Discord app through local RPC, so no bot joins the call.
+- **Kosmik Layouts** keeps one live scene in OBS. Open a game and your camera, chat and alerts slide to where you placed them for it, and your game capture points at it; close it and you're back to your "just chatting" layout. It never creates, deletes or renames anything in OBS.
+- **Kosmik Stagehand** starts Streamer.bot, Speaker.bot, StreamLinkr and anything else you add when OBS opens, one after another, and can close them when OBS closes. It has a status board, a pre-flight check, profiles and Stream Deck hooks.
 
-Both share the same look (Studio, Daylight, Pixel) and work together: set the Kosmik Voice overlay to **Free box** and each layout can place it somewhere else.
+## They work together
+
+- **One look.** All three have the same control page style (Studio, Daylight, Pixel) and speak Spanish or English.
+- **Side by side.** Each runs its own local page (Voice on port 7429, Layouts on 7430, Stagehand on 7431), so they never get in each other's way.
+- **Voice moves with your layouts.** Set the Kosmik Voice overlay to **Free box**, and each Kosmik Layouts layout can put it somewhere else.
+- **Stagehand starts the other two.** Both are built-in presets that find the installed app by themselves, and the status board has an *Open page* button for each.
+
+Each is a small Windows tray app (about a 2.5 MB download) that starts with Windows and updates itself with one click. All are MIT licensed.
 
 ## Built with
 
-Rust · JavaScript · Node.js · OBS browser sources · OBS WebSocket · Discord RPC
+Rust · Tauri · plain JavaScript · OBS WebSocket · Discord RPC · Win32
