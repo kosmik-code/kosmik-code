@@ -2,6 +2,8 @@
 
 I stream as **Kosmik** and build small tools for streamers: free, local, and running on your own PC. No accounts, no cloud, nothing to host.
 
+**Website: [kosmik-code.github.io](https://kosmik-code.github.io)**: all three apps, with screenshots and one-click downloads.
+
 ## Projects
 
 | | What it does | Download |
