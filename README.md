@@ -29,6 +29,10 @@ Each is a small Windows tray app (about a 2.5 MB download) that starts with Wind
 
 **[Kosmik Synchro](https://github.com/kosmik-code/kosmik-synchro)** turns your NIKKE account into a report you can paste into an AI to ask who to invest in and which teams to run. It's a web page, so there's nothing to install: [open it](https://kosmik-code.github.io/kosmik-synchro/). Unofficial fan tool.
 
+## Support
+
+Everything here is free. If you enjoy the tools and want to contribute something, there's a [Ko-fi](https://ko-fi.com/kosmikgg).
+
 ## Built with
 
 Rust · Tauri · plain JavaScript · OBS WebSocket · Discord RPC · Win32
