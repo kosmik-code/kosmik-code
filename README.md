@@ -1,29 +1,31 @@
 # Hi, I'm Kosmik
 
-I stream as **Kosmik** and build small tools for streamers: free, local, and running on your own PC. No accounts, no cloud, nothing to host.
+I stream as **Kosmik** and build free, open-source tools for streamers. They run on your own PC: no cloud, nothing to host, no extra account to make.
 
-**Website: [kosmik-code.github.io](https://kosmik-code.github.io)**: all three apps, with screenshots and one-click downloads.
+## Kosmik Suite
 
-## Projects
+**One window for your whole stream.** [Download for Windows](https://github.com/kosmik-code/kosmik-suite/releases/latest) · [Website](https://kosmik-code.github.io/) · [Code and setup guide](https://github.com/kosmik-code/kosmik-suite)
 
-| | What it does | Download |
-|---|---|---|
-| **[Kosmik Voice](https://github.com/kosmik-code/kosmik-voice)** | Shows who's talking in your Discord call, right on your stream | [Latest release](https://github.com/kosmik-code/kosmik-voice/releases/latest) |
-| **[Kosmik Layouts](https://github.com/kosmik-code/kosmik-layouts)** | Rearranges your OBS scene for each game you play | [Latest release](https://github.com/kosmik-code/kosmik-layouts/releases/latest) |
-| **[Kosmik Stagehand](https://github.com/kosmik-code/kosmik-stagehand)** | Starts your stream software for you when OBS opens | [Latest release](https://github.com/kosmik-code/kosmik-stagehand/releases/latest) |
+[![Kosmik Suite while live: Twitch, Kick and YouTube chat in one list, next to the stream title, recent activity and live tools.](https://raw.githubusercontent.com/kosmik-code/kosmik-suite/main/docs/live.png)](https://github.com/kosmik-code/kosmik-suite)
 
-- **Kosmik Voice** is a Discord voice overlay for OBS: avatars or your own pictures that react when people talk, mute or deafen, with ready-made templates, five styles (Clean, Pixel café, Neón, Cómic, Glass) and nicknames. It talks to your own Discord app through local RPC, so no bot joins the call.
-- **Kosmik Layouts** keeps one live scene in OBS. Open a game and your camera, chat and alerts slide to where you placed them for it, and your game capture points at it; close it and you're back to your "just chatting" layout. It never creates, deletes or renames anything in OBS.
-- **Kosmik Stagehand** starts Streamer.bot, Speaker.bot, StreamLinkr and anything else you add when OBS opens, one after another, and can close them when OBS closes. It has a status board, a pre-flight check, profiles and Stream Deck hooks.
+- **Stream** puts Twitch, Kick and YouTube chat in one list. Reply, moderate and change your titles from there, and add overlays to OBS: chat, alerts, goals, now playing and more, each with its own style.
+- **Layouts** moves your camera, chat and alerts to where you want them for each game, as soon as you open it.
+- **Voice** shows who's talking in your Discord call, with their avatars or your own pictures. No bot joins the call.
+- **Programs** starts your stream software in order when OBS opens, and checks that everything is ready before you go live.
 
-## They work together
+It's in English and Spanish, and you can turn off the sections you don't use. Stream works through [Streamer.bot](https://streamer.bot/).
 
-- **One look.** All three have the same control page style (Studio, Daylight, Pixel) and speak Spanish or English.
-- **Side by side.** Each runs its own local page (Voice on port 7429, Layouts on 7430, Stagehand on 7431), so they never get in each other's way.
-- **Voice moves with your layouts.** Set the Kosmik Voice overlay to **Free box**, and each Kosmik Layouts layout can put it somewhere else.
-- **Stagehand starts the other two.** Both are built-in presets that find the installed app by themselves, and the status board has an *Open page* button for each.
+### How it started
 
-Each is a small Windows tray app (about a 2.5 MB download) that starts with Windows and updates itself with one click. All are MIT licensed.
+The suite began as separate little apps, each with one job:
+
+1. **[Kosmik Voice](https://github.com/kosmik-code/kosmik-voice)** showed my Discord call on stream.
+2. **[Kosmik Layouts](https://github.com/kosmik-code/kosmik-layouts)** rearranged OBS for each game.
+3. **[Kosmik Stagehand](https://github.com/kosmik-code/kosmik-stagehand)** opened everything else when OBS opened.
+
+Then I wanted one place for chat and titles on every platform, and that would have been a fourth app to keep running. So I put them all together: one app, one OBS connection, one set of hotkeys and one update.
+
+The original repos are still up, but new work happens in the suite. If you use the separate apps, the suite can [bring your settings over](https://github.com/kosmik-code/kosmik-suite#moving-from-the-separate-programs), and your OBS sources keep working.
 
 ## For NIKKE players
 
